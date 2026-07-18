@@ -1,0 +1,681 @@
+<!doctype html>
+<html lang="en-AU">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <meta name="theme-color" content="#1b1b1b">
+  <meta name="description" content="FloorMate Privacy Policy - how the FloorMate app collects, uses, protects and shares information.">
+  <meta name="robots" content="index, follow">
+  <title>Privacy Policy | FloorMate</title>
+  <style>
+    :root {
+      --charcoal: #1b1b1b;
+      --charcoal-soft: #292723;
+      --gold: #b79557;
+      --gold-bright: #d1ae6c;
+      --cream: #f8f3e8;
+      --cream-deep: #eee3cc;
+      --rust: #a7593d;
+      --orange: #a44800;
+      --ink: #292721;
+      --muted: #6d685e;
+      --line: rgba(74, 62, 43, .14);
+      --panel: rgba(255, 255, 255, .78);
+      --shadow: 0 22px 70px rgba(39, 31, 20, .10);
+      --radius-lg: 28px;
+      --radius-md: 18px;
+      --content: 1180px;
+    }
+
+    * { box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      scroll-padding-top: 92px;
+    }
+
+    body {
+      margin: 0;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 8% 5%, rgba(183, 149, 87, .18), transparent 28rem),
+        radial-gradient(circle at 95% 16%, rgba(167, 89, 61, .10), transparent 30rem),
+        var(--cream);
+      font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", sans-serif;
+      font-size: 17px;
+      line-height: 1.7;
+      text-rendering: optimizeLegibility;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    a {
+      color: var(--orange);
+      text-underline-offset: 3px;
+      text-decoration-thickness: 1px;
+    }
+
+    a:hover { color: var(--rust); }
+
+    a:focus-visible,
+    summary:focus-visible {
+      outline: 3px solid rgba(164, 72, 0, .30);
+      outline-offset: 4px;
+      border-radius: 6px;
+    }
+
+    .site-header {
+      position: sticky;
+      top: 0;
+      z-index: 20;
+      border-bottom: 1px solid rgba(255, 255, 255, .08);
+      background: rgba(27, 27, 27, .94);
+      backdrop-filter: blur(18px);
+      -webkit-backdrop-filter: blur(18px);
+    }
+
+    .header-inner {
+      width: min(calc(100% - 40px), var(--content));
+      min-height: 72px;
+      margin: 0 auto;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+
+    .brand {
+      display: inline-flex;
+      align-items: center;
+      gap: 12px;
+      color: #fff;
+      text-decoration: none;
+      font-weight: 760;
+      letter-spacing: -.02em;
+    }
+
+    .brand-mark {
+      width: 38px;
+      height: 38px;
+      display: grid;
+      place-items: center;
+      border: 1px solid rgba(222, 200, 142, .34);
+      border-radius: 11px;
+      color: var(--gold-bright);
+      background: linear-gradient(145deg, #2f2b25, #161513);
+      box-shadow: inset 0 1px rgba(255, 255, 255, .06);
+    }
+
+    .brand-mark svg { width: 25px; height: 25px; }
+
+    .header-label {
+      color: rgba(255, 255, 255, .64);
+      font-size: 14px;
+      font-weight: 650;
+      letter-spacing: .04em;
+      text-transform: uppercase;
+    }
+
+    .hero {
+      width: min(calc(100% - 40px), var(--content));
+      margin: 0 auto;
+      padding: 84px 0 54px;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) minmax(280px, 390px);
+      align-items: end;
+      gap: 60px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      margin-bottom: 22px;
+      color: var(--orange);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: .12em;
+      text-transform: uppercase;
+    }
+
+    .eyebrow::before {
+      content: "";
+      width: 28px;
+      height: 2px;
+      border-radius: 2px;
+      background: var(--gold);
+    }
+
+    h1, h2, h3 {
+      margin-top: 0;
+      color: var(--charcoal);
+      letter-spacing: -.035em;
+      line-height: 1.12;
+    }
+
+    h1 {
+      max-width: 760px;
+      margin-bottom: 24px;
+      font-size: clamp(46px, 7vw, 82px);
+      font-weight: 780;
+    }
+
+    h2 {
+      margin-bottom: 18px;
+      font-size: clamp(29px, 4vw, 42px);
+      font-weight: 750;
+    }
+
+    h3 {
+      margin-bottom: 8px;
+      font-size: 20px;
+      font-weight: 730;
+      letter-spacing: -.02em;
+    }
+
+    p { margin: 0 0 18px; }
+
+    .hero-copy {
+      max-width: 690px;
+      margin-bottom: 0;
+      color: var(--muted);
+      font-size: clamp(18px, 2.1vw, 22px);
+      line-height: 1.55;
+    }
+
+    .policy-meta {
+      padding: 26px;
+      border: 1px solid rgba(183, 149, 87, .28);
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, .55);
+      box-shadow: var(--shadow);
+    }
+
+    .meta-row {
+      display: flex;
+      justify-content: space-between;
+      gap: 20px;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .meta-row:first-child { padding-top: 0; }
+    .meta-row:last-child { padding-bottom: 0; border-bottom: 0; }
+    .meta-label { color: var(--muted); font-size: 14px; }
+    .meta-value { text-align: right; font-size: 14px; font-weight: 720; }
+
+    .trust-strip {
+      width: min(calc(100% - 40px), var(--content));
+      margin: 0 auto 72px;
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      overflow: hidden;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, .62);
+    }
+
+    .trust-item {
+      min-height: 112px;
+      padding: 25px 27px;
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      border-right: 1px solid var(--line);
+    }
+
+    .trust-item:last-child { border-right: 0; }
+
+    .trust-icon {
+      flex: 0 0 42px;
+      width: 42px;
+      height: 42px;
+      display: grid;
+      place-items: center;
+      border-radius: 13px;
+      color: var(--orange);
+      background: rgba(183, 149, 87, .16);
+      font-size: 20px;
+      font-weight: 800;
+    }
+
+    .trust-item strong { display: block; color: var(--charcoal); font-size: 16px; }
+    .trust-item span { display: block; color: var(--muted); font-size: 14px; line-height: 1.45; }
+
+    .layout {
+      width: min(calc(100% - 40px), var(--content));
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 250px minmax(0, 1fr);
+      align-items: start;
+      gap: 54px;
+    }
+
+    .contents {
+      position: sticky;
+      top: 102px;
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: var(--radius-md);
+      background: rgba(255, 255, 255, .52);
+    }
+
+    .contents-title {
+      margin-bottom: 12px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+      letter-spacing: .1em;
+      text-transform: uppercase;
+    }
+
+    .contents a {
+      display: block;
+      padding: 7px 0;
+      color: var(--ink);
+      font-size: 14px;
+      font-weight: 620;
+      line-height: 1.35;
+      text-decoration: none;
+    }
+
+    .contents a:hover { color: var(--orange); }
+
+    .policy { min-width: 0; }
+
+    .section {
+      margin-bottom: 30px;
+      padding: clamp(26px, 4vw, 48px);
+      border: 1px solid var(--line);
+      border-radius: var(--radius-lg);
+      background: var(--panel);
+      box-shadow: 0 12px 40px rgba(39, 31, 20, .045);
+    }
+
+    .section-number {
+      display: inline-grid;
+      width: 34px;
+      height: 34px;
+      margin-bottom: 24px;
+      place-items: center;
+      border-radius: 50%;
+      color: #fff;
+      background: var(--orange);
+      font-size: 13px;
+      font-weight: 800;
+    }
+
+    .lead { color: var(--muted); font-size: 19px; }
+
+    .data-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 14px;
+      margin-top: 26px;
+    }
+
+    .data-card {
+      padding: 22px;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      background: rgba(248, 243, 232, .58);
+    }
+
+    .data-card p { margin: 0; color: var(--muted); font-size: 15px; line-height: 1.55; }
+
+    .callout {
+      margin: 28px 0 4px;
+      padding: 22px 24px;
+      border-left: 4px solid var(--gold);
+      border-radius: 4px 16px 16px 4px;
+      color: var(--charcoal-soft);
+      background: rgba(222, 200, 142, .22);
+    }
+
+    .callout strong { color: var(--orange); }
+
+    .plain-list {
+      margin: 18px 0 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    .plain-list li {
+      position: relative;
+      margin: 10px 0;
+      padding-left: 28px;
+    }
+
+    .plain-list li::before {
+      content: "";
+      position: absolute;
+      top: .7em;
+      left: 2px;
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gold);
+      box-shadow: 0 0 0 5px rgba(183, 149, 87, .12);
+    }
+
+    .service-row {
+      display: grid;
+      grid-template-columns: 170px 1fr;
+      gap: 24px;
+      padding: 19px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .service-row:last-child { border-bottom: 0; }
+    .service-row strong { color: var(--charcoal); }
+    .service-row span { color: var(--muted); }
+
+    .contact-card {
+      overflow: hidden;
+      color: #fff;
+      background:
+        radial-gradient(circle at 92% 0, rgba(183, 149, 87, .28), transparent 22rem),
+        var(--charcoal);
+      border-color: rgba(255, 255, 255, .05);
+    }
+
+    .contact-card h2,
+    .contact-card h3 { color: #fff; }
+
+    .contact-card p { color: rgba(255, 255, 255, .70); }
+
+    .contact-link {
+      display: inline-flex;
+      align-items: center;
+      margin-top: 10px;
+      padding: 13px 18px;
+      border: 1px solid rgba(222, 200, 142, .28);
+      border-radius: 12px;
+      color: var(--cream);
+      background: rgba(255, 255, 255, .06);
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .contact-link:hover { color: #fff; background: rgba(255, 255, 255, .10); }
+
+    footer {
+      width: min(calc(100% - 40px), var(--content));
+      margin: 60px auto 0;
+      padding: 34px 0 46px;
+      display: flex;
+      justify-content: space-between;
+      gap: 24px;
+      border-top: 1px solid var(--line);
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .footer-brand { color: var(--charcoal); font-weight: 750; }
+
+    @media (max-width: 900px) {
+      .hero { grid-template-columns: 1fr; gap: 34px; padding-top: 58px; }
+      .policy-meta { max-width: 520px; }
+      .layout { grid-template-columns: 1fr; }
+      .contents { position: static; display: none; }
+      .trust-strip { grid-template-columns: 1fr; }
+      .trust-item { border-right: 0; border-bottom: 1px solid var(--line); }
+      .trust-item:last-child { border-bottom: 0; }
+    }
+
+    @media (max-width: 620px) {
+      body { font-size: 16px; }
+      .header-inner, .hero, .trust-strip, .layout, footer { width: min(calc(100% - 24px), var(--content)); }
+      .header-label { display: none; }
+      .hero { padding-top: 44px; }
+      .data-grid { grid-template-columns: 1fr; }
+      .service-row { grid-template-columns: 1fr; gap: 4px; }
+      footer { flex-direction: column; }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+    }
+
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --ink: #f2ede4;
+        --muted: #b8afa1;
+        --line: rgba(235, 216, 180, .13);
+        --panel: rgba(35, 33, 29, .88);
+      }
+
+      body {
+        background:
+          radial-gradient(circle at 8% 5%, rgba(183, 149, 87, .13), transparent 28rem),
+          radial-gradient(circle at 95% 16%, rgba(167, 89, 61, .09), transparent 30rem),
+          #171614;
+      }
+
+      h1, h2, h3, .trust-item strong, .service-row strong, .footer-brand { color: #f7f1e8; }
+      .policy-meta, .trust-strip, .contents { background: rgba(40, 37, 32, .72); }
+      .data-card { background: rgba(20, 19, 17, .42); }
+      .callout { color: #eee5d8; background: rgba(183, 149, 87, .14); }
+    }
+
+    @media print {
+      body { background: #fff; color: #111; font-size: 12pt; }
+      .site-header, .contents, .trust-strip { display: none; }
+      .hero, .layout, footer { width: 100%; }
+      .hero { display: block; padding: 0 0 30px; }
+      .policy-meta { box-shadow: none; margin-top: 24px; }
+      .section { break-inside: avoid; box-shadow: none; }
+      .contact-card { color: #111; background: #fff; }
+      .contact-card h2, .contact-card h3, .contact-card p { color: #111; }
+    }
+  </style>
+</head>
+<body>
+  <!--
+    BEFORE PUBLISHING:
+    1. Replace privacy@YOUR-DOMAIN.example with a monitored email address.
+    2. Have the final wording reviewed for your business and launch regions.
+  -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand" href="#top" aria-label="FloorMate privacy policy home">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 32 32" fill="none">
+            <path d="M5 5h8v8H5zM16 5h11v7H16zM5 16h8v11H5zM16 15h11v5H16zM16 23h5v4h-5zM24 23h3v4h-3z" fill="currentColor"/>
+          </svg>
+        </span>
+        <span>FloorMate</span>
+      </a>
+      <span class="header-label">Privacy Policy</span>
+    </div>
+  </header>
+
+  <main id="top">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <span class="eyebrow">Privacy, plainly explained</span>
+        <h1 id="page-title">Your business data stays your business.</h1>
+        <p class="hero-copy">This policy explains what FloorMate collects, why it is needed, how it is protected and the choices available to you.</p>
+      </div>
+      <aside class="policy-meta" aria-label="Policy details">
+        <div class="meta-row"><span class="meta-label">Effective</span><span class="meta-value">19 July 2026</span></div>
+        <div class="meta-row"><span class="meta-label">Applies to</span><span class="meta-value">FloorMate for iOS</span></div>
+        <div class="meta-row"><span class="meta-label">Primary region</span><span class="meta-value">Australia</span></div>
+        <div class="meta-row"><span class="meta-label">Last reviewed</span><span class="meta-value">19 July 2026</span></div>
+      </aside>
+    </section>
+
+    <section class="trust-strip" aria-label="Privacy highlights">
+      <div class="trust-item">
+        <span class="trust-icon" aria-hidden="true">✓</span>
+        <div><strong>No advertising tracking</strong><span>We do not sell personal information or use it for cross-company advertising.</span></div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon" aria-hidden="true">⌁</span>
+        <div><strong>Purpose-limited access</strong><span>Contacts, photos and notifications are used only after you choose the related feature.</span></div>
+      </div>
+      <div class="trust-item">
+        <span class="trust-icon" aria-hidden="true">◆</span>
+        <div><strong>Protected business details</strong><span>Bank details are encrypted before cloud storage.</span></div>
+      </div>
+    </section>
+
+    <div class="layout">
+      <nav class="contents" aria-label="Privacy policy contents">
+        <div class="contents-title">On this page</div>
+        <a href="#scope">Scope</a>
+        <a href="#information">Information we collect</a>
+        <a href="#use">How information is used</a>
+        <a href="#permissions">Device permissions</a>
+        <a href="#providers">Service providers</a>
+        <a href="#sharing">Sharing and tracking</a>
+        <a href="#security">Security and retention</a>
+        <a href="#rights">Your choices and rights</a>
+        <a href="#international">International processing</a>
+        <a href="#contact">Contact us</a>
+      </nav>
+
+      <article class="policy">
+        <section class="section" id="scope">
+          <span class="section-number">01</span>
+          <h2>Scope</h2>
+          <p class="lead"><strong>FloorMate</strong> ("we", "us" or "our") operates the FloorMate iPhone and iPad application.</p>
+          <p>This policy applies to information processed when you create an account, use FloorMate, contact support or otherwise interact with the app. FloorMate is a business administration tool for flooring professionals and is not directed to children.</p>
+        </section>
+
+        <section class="section" id="information">
+          <span class="section-number">02</span>
+          <h2>Information we collect</h2>
+          <p class="lead">We collect information you provide, operational information needed to run the service, and limited diagnostics used to improve reliability.</p>
+          <div class="data-grid">
+            <div class="data-card">
+              <h3>Account information</h3>
+              <p>Name, email address, account identifier and authentication provider.</p>
+            </div>
+            <div class="data-card">
+              <h3>Business and customer records</h3>
+              <p>Company details, clients, items, estimates, invoices, jobs, measurements, schedules, suppliers, stock records, notes and signatures.</p>
+            </div>
+            <div class="data-card">
+              <h3>Financial business information</h3>
+              <p>Invoice totals, expenses, externally recorded payments and optional bank details used on your business documents.</p>
+            </div>
+            <div class="data-card">
+              <h3>Files you select</h3>
+              <p>Business logos, receipt images and job photos that you choose to attach and save.</p>
+            </div>
+            <div class="data-card">
+              <h3>Selected contacts</h3>
+              <p>Contact details from a single person you deliberately choose to prefill a client record. FloorMate does not request bulk address-book access.</p>
+            </div>
+            <div class="data-card">
+              <h3>Usage and diagnostics</h3>
+              <p>Privacy-filtered product interactions, app version, device diagnostics, crash information and sanitised operation names.</p>
+            </div>
+          </div>
+          <div class="callout"><strong>Payment clarification:</strong> FloorMate records payments that you report as received outside the app. FloorMate does not process cards, transfer funds or operate a payment gateway.</div>
+        </section>
+
+        <section class="section" id="use">
+          <span class="section-number">03</span>
+          <h2>How information is used</h2>
+          <p>We use information only where reasonably necessary to:</p>
+          <ul class="plain-list">
+            <li>Create and secure your account.</li>
+            <li>Provide, synchronise and maintain FloorMate features.</li>
+            <li>Generate estimates, invoices, receipts and other documents you request.</li>
+            <li>Organise jobs, measurements, expenses, schedules, suppliers and stock.</li>
+            <li>Send reminders and notifications you choose to enable.</li>
+            <li>Diagnose failures, measure feature performance and improve reliability.</li>
+            <li>Respond to support, privacy and security requests.</li>
+            <li>Comply with applicable legal obligations and protect users, FloorMate and others.</li>
+          </ul>
+        </section>
+
+        <section class="section" id="permissions">
+          <span class="section-number">04</span>
+          <h2>Device permissions and on-device processing</h2>
+          <div class="service-row"><strong>Contacts</strong><span>Optional. Apple's single-contact picker lets you choose one contact to prefill a client record.</span></div>
+          <div class="service-row"><strong>Photos</strong><span>Optional. You choose images for a company logo, receipt or job record.</span></div>
+          <div class="service-row"><strong>Notifications</strong><span>Optional. Permission is requested when you enable invoice reminders and can be changed in iOS Settings.</span></div>
+          <div class="service-row"><strong>Receipt recognition</strong><span>Apple's Vision framework analyses a receipt image on your device to suggest receipt details. The image is uploaded only if you save it with an expense.</span></div>
+        </section>
+
+        <section class="section" id="providers">
+          <span class="section-number">05</span>
+          <h2>Service providers</h2>
+          <p>FloorMate relies on selected providers to operate the app. They process information on our behalf under their respective terms and privacy practices.</p>
+          <div class="service-row"><strong>Google Firebase</strong><span>Authentication, Cloud Firestore, Cloud Storage, Analytics, App Check and Crashlytics.</span></div>
+          <div class="service-row"><strong>Google Sign-In</strong><span>Authentication when you choose to sign in with Google.</span></div>
+          <div class="service-row"><strong>Sign in with Apple</strong><span>Authentication when you choose to sign in with Apple.</span></div>
+          <p class="callout">We intentionally exclude customer-entered document text, client details and financial values from product analytics events and sanitised crash reports.</p>
+        </section>
+
+        <section class="section" id="sharing">
+          <span class="section-number">06</span>
+          <h2>Sharing, sale and tracking</h2>
+          <p>We do not sell personal information. FloorMate does not contain third-party advertising and does not use your information to track you across apps or websites owned by other companies.</p>
+          <p>Information may be disclosed:</p>
+          <ul class="plain-list">
+            <li>To service providers that help operate FloorMate.</li>
+            <li>When you direct the app to share or email a document.</li>
+            <li>To comply with law, regulation, legal process or enforceable government request.</li>
+            <li>To investigate fraud, security incidents or threats to rights and safety.</li>
+            <li>As part of a business transaction, subject to appropriate notice and safeguards.</li>
+          </ul>
+        </section>
+
+        <section class="section" id="security">
+          <span class="section-number">07</span>
+          <h2>Storage, security and retention</h2>
+          <p>FloorMate transmits information using encrypted network connections and stores cloud records using Firebase services. Access rules scope business records to authenticated owners and authorised company members.</p>
+          <p>Optional bank details are encrypted using AES-GCM before they are written to cloud storage. We use reasonable technical and organisational safeguards, but no storage or transmission method can be guaranteed completely secure.</p>
+          <p>We retain information while your account is active and as reasonably necessary to provide the service, meet legal obligations, resolve disputes and enforce agreements. When you request deletion of associated stored data, we will verify the request and delete or de-identify information unless retention is required by law.</p>
+        </section>
+
+        <section class="section" id="rights">
+          <span class="section-number">08</span>
+          <h2>Your choices and rights</h2>
+          <p>Depending on where you live, you may have rights to request access, correction, export, restriction, objection or deletion of personal information. You may also have a right to complain to the relevant privacy regulator.</p>
+          <ul class="plain-list">
+            <li>You decide which clients, contacts, records and images to add.</li>
+            <li>You can change notification permission in iOS Settings.</li>
+            <li>You can remove individual business records where the app provides a delete action.</li>
+            <li>You can remove your sign-in account from <strong>More &gt; Settings &gt; Delete Account</strong>.</li>
+            <li>To request deletion of associated stored business data, contact us using the address below.</li>
+          </ul>
+          <div class="callout"><strong>Before deleting an account:</strong> export or retain any invoices and business records you are legally required to keep. Deletion cannot be undone.</div>
+        </section>
+
+        <section class="section" id="international">
+          <span class="section-number">09</span>
+          <h2>International processing and Australian users</h2>
+          <p>Our service providers may process information in Australia and other countries where they or their subprocessors operate. Privacy and data-protection laws may differ between countries. Where required, we use contractual and technical safeguards for international processing.</p>
+          <p>Australian users may contact us with questions or complaints about handling of personal information. We will investigate and respond within a reasonable period. Where applicable, you may also contact the Office of the Australian Information Commissioner.</p>
+        </section>
+
+        <section class="section">
+          <span class="section-number">10</span>
+          <h2>Children and policy changes</h2>
+          <p>FloorMate is a business tool and is not directed to children. We do not knowingly collect personal information from children.</p>
+          <p>We may update this policy to reflect product, legal or operational changes. The current version will remain available at this URL with its effective date. We will provide additional notice in the app when a change materially affects your rights or how information is used.</p>
+        </section>
+
+        <section class="section contact-card" id="contact">
+          <span class="section-number">11</span>
+          <h2>Contact us</h2>
+          <p>Questions, privacy requests and complaints can be sent to the FloorMate privacy contact.</p>
+          <h3>FloorMate</h3>
+          <p>Australia</p>
+          <a class="contact-link" href="mailto:https://ahmedezzat96.github.io/FloorMate-Privacy/">https://ahmedezzat96.github.io/FloorMate-Privacy/</a>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer>
+    <span class="footer-brand">FloorMate</span>
+    <span>Privacy Policy · Effective 19 July 2026</span>
+  </footer>
+</body>
+</html>
